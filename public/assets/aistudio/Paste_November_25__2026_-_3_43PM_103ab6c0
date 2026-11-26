@@ -1,0 +1,1301 @@
+# PROJECT: PROGRAMMERS HUB
+## Full-Stack Developer Community & Social Networking Platform
+
+### 1. PROJECT OVERVIEW
+
+Build a complete, professional, production-ready web application called **PROGRAMMERS HUB**.
+
+Programmers Hub is a global online community designed specifically for programmers, software developers, technology enthusiasts, designers, students, and IT professionals.
+
+The platform should provide a central digital environment where developers can:
+
+- Connect with other programmers around the world.
+- Share programming knowledge and ideas.
+- Publish posts, tutorials, and code snippets.
+- Communicate through private and group messaging.
+- Create and participate in programming communities.
+- Showcase software development projects.
+- Ask technical questions and provide answers.
+- Discover developers and potential collaborators.
+- Share employment opportunities and freelance projects.
+- Access programming resources.
+- Build professional developer profiles.
+
+The platform should initially encourage participation from Malawi while supporting an international developer community.
+
+The overall experience should combine the useful characteristics of developer social networking, professional networking, project portfolios, discussion forums, and real-time communication.
+
+**This must be a real, fully functional application, not a static design or demonstration website.**
+
+---
+
+# 2. TECHNOLOGY STACK
+
+Use the following technologies:
+
+### Frontend
+- React
+- TypeScript
+- Tailwind CSS
+- Modern reusable React components
+- Lucide icons
+- Responsive layouts
+
+### Backend
+Use Supabase for:
+
+- PostgreSQL database.
+- Authentication.
+- User sessions.
+- Realtime messaging.
+- Realtime notifications.
+- Database APIs.
+- File and image storage.
+- Row Level Security.
+
+### Development architecture
+- Organize the project into reusable components.
+- Separate frontend, backend services, hooks, utilities, and types.
+- Use a clean and scalable folder structure.
+- Use environment variables for configuration.
+- Implement proper error handling.
+- Use reusable forms and validation.
+- Use loading states and empty states.
+- Implement pagination and database query optimization.
+
+Do not hardcode demonstration data as a replacement for real backend functionality.
+
+Do not expose Supabase service-role keys or other private credentials in frontend code.
+
+---
+
+# 3. DESIGN SYSTEM AND BRAND IDENTITY
+
+Create a premium, modern, professional technology-community design.
+
+### Visual identity
+
+Platform name: PROGRAMMERS HUB
+
+Suggested tagline:
+
+"CONNECT. CODE. COLLABORATE. CREATE."
+
+Design direction:
+- Premium dark-mode interface.
+- Deep charcoal backgrounds.
+- Dark navy navigation surfaces.
+- Electric purple primary accent.
+- Modern blue secondary accent.
+- White primary typography.
+- Soft grey secondary typography.
+- Subtle borders.
+- Rounded cards.
+- Professional icons.
+- Smooth transitions and subtle animations.
+- Attractive project previews.
+- Clean dashboard layouts.
+
+Use a consistent design system throughout the application.
+
+### UI requirements
+
+- Create a professional logo treatment for PROGRAMMERS HUB.
+- Design an attractive landing page.
+- Design a consistent navigation system.
+- Create responsive cards, buttons, forms, tables, and dialogs.
+- Use consistent typography and spacing.
+- Provide attractive hover and focus states.
+- Use skeleton loaders where appropriate.
+- Include helpful empty states.
+- Support dark and light themes if practical.
+
+### Responsive design
+
+The application must work properly on:
+
+1. Desktop computers.
+2. Laptops.
+3. Tablets.
+4. Android smartphones.
+5. iPhones.
+
+On desktop, use a professional sidebar navigation.
+
+On mobile, provide a compact, intuitive mobile navigation system with a suitable bottom navigation bar.
+
+Never allow horizontal overflow or broken layouts on small screens.
+
+---
+
+# 4. PUBLIC LANDING PAGE
+
+Create a professional landing page that introduces Programmers Hub to visitors.
+
+### Navigation bar
+
+Include:
+- Programmers Hub logo.
+- Home.
+- Explore Developers.
+- Projects.
+- Communities.
+- About.
+- Sign In.
+- Join Community.
+
+### Hero section
+
+Main headline:
+
+"Where Developers Connect, Create and Collaborate."
+
+Supporting description:
+
+"Join a growing community of programmers. Share your ideas, showcase your projects, learn from other developers and build the future together."
+
+Primary button: JOIN THE COMMUNITY
+
+Secondary button: EXPLORE DEVELOPERS
+
+Use attractive developer-themed visuals, subtle gradients, and professional illustrations.
+
+### Landing page sections
+
+1. Hero section.
+2. Community statistics.
+3. Featured developers.
+4. Featured projects.
+5. Popular programming communities.
+6. Latest community discussions.
+7. Why join Programmers Hub?
+8. Community benefits.
+9. Testimonials.
+10. Final registration call-to-action.
+11. Professional footer.
+
+Community statistics must come from real database information once available. Never invent platform statistics.
+
+The landing page must be accessible without requiring authentication.
+
+---
+
+# 5. AUTHENTICATION SYSTEM
+
+Build a complete authentication system connected to Supabase Auth.
+
+### Pages
+
+1. Sign Up.
+2. Sign In.
+3. Forgot Password.
+4. Reset Password.
+5. Email Verification.
+6. Profile Setup.
+
+### Registration form
+
+Collect:
+
+- Full name.
+- Username.
+- Email address.
+- Password.
+- Confirm password.
+- Country.
+- Programming interests.
+- Programming experience level.
+- Optional profile picture.
+
+Allow users to choose their programming interests:
+
+- HTML.
+- CSS.
+- JavaScript.
+- TypeScript.
+- PHP.
+- Python.
+- Java.
+- C#.
+- C++.
+- React.
+- Node.js.
+- Flutter.
+- Kotlin.
+- Swift.
+- SQL.
+- Artificial Intelligence.
+- Machine Learning.
+- Cybersecurity.
+- UI/UX Design.
+- Other technologies.
+
+Experience levels:
+
+- Beginner.
+- Intermediate.
+- Advanced.
+- Professional.
+
+### Authentication requirements
+
+- Secure registration.
+- Secure login.
+- Email verification.
+- Password recovery.
+- Password reset.
+- Session persistence.
+- Secure logout.
+- Protected application routes.
+- Username uniqueness.
+- Email uniqueness.
+- Form validation.
+- Appropriate authentication error messages.
+
+Users must complete their profile setup before accessing all community features.
+
+---
+
+# 6. MAIN USER DASHBOARD
+
+Create a professional dashboard that becomes the central area of the application after successful login.
+
+### Dashboard layout
+
+Desktop layout:
+
+LEFT SIDEBAR:
+- Dashboard.
+- Community Feed.
+- Explore.
+- Messages.
+- Projects.
+- Communities.
+- Questions & Answers.
+- Opportunities.
+- Resources.
+- Notifications.
+- My Profile.
+- Settings.
+
+MAIN CONTENT:
+- Welcome message.
+- Create Post section.
+- Community feed.
+- Trending discussions.
+- Featured projects.
+- Recommended developers.
+- Latest community activity.
+
+RIGHT SIDEBAR:
+- Trending topics.
+- Popular communities.
+- Online members.
+- Upcoming events.
+- Suggested developers.
+
+Display the authenticated user's profile picture and username in the navigation.
+
+Make the dashboard dynamic and personalized.
+
+---
+
+# 7. COMMUNITY FEED AND SOCIAL INTERACTION
+
+Build a fully functional social networking feed.
+
+### Post creation
+
+Members should be able to publish:
+
+- Text posts.
+- Image posts.
+- Code snippets.
+- Programming tutorials.
+- Links.
+- Technical questions.
+- Project announcements.
+- Educational content.
+
+Post fields:
+
+- Post content.
+- Optional image attachments.
+- Optional code snippet.
+- Programming category.
+- Tags.
+- Creation date.
+- Author information.
+
+### Post interactions
+
+Implement:
+
+- Like and unlike.
+- Comments.
+- Replies to comments.
+- Share posts.
+- Bookmark posts.
+- Edit own posts.
+- Delete own posts.
+- Report posts.
+- View post details.
+
+### Feed categories
+
+- All Posts.
+- General Programming.
+- Web Development.
+- Mobile Development.
+- Artificial Intelligence.
+- Cybersecurity.
+- Database Development.
+- UI/UX Design.
+- Programming Tutorials.
+- Project Announcements.
+
+### Feed functionality
+
+- Latest posts.
+- Trending posts.
+- Following feed.
+- Personalized recommendations.
+- Pagination or infinite scrolling.
+- Search posts.
+- Filter by category.
+- Real-time updates where appropriate.
+
+Display author avatars, usernames, timestamps, content, images, code blocks, and interaction counts.
+
+---
+
+# 8. REAL-TIME MESSAGING SYSTEM
+
+Create a complete messaging center.
+
+This is one of the most important features of Programmers Hub.
+
+### Private messaging
+
+Members should be able to:
+
+- Find other developers.
+- Start private conversations.
+- Send text messages.
+- Share images.
+- Share files.
+- Share code snippets.
+- Reply to messages.
+- Delete their own messages where permitted.
+- View message timestamps.
+- See read receipts.
+- See typing indicators.
+- See online and offline status.
+
+### Group messaging
+
+Allow members to:
+
+- Create group conversations.
+- Add participants.
+- Remove participants according to permissions.
+- Set group names.
+- Upload group profile pictures.
+- Add group descriptions.
+- Assign group administrators.
+- Send messages.
+- Share files.
+- View group members.
+
+### Messaging interface
+
+Use a professional three-section desktop layout:
+
+LEFT:
+- Conversations list.
+- Search conversations.
+- Unread message counters.
+
+CENTER:
+- Active conversation.
+- Message history.
+- Message composer.
+- File attachment controls.
+- Send button.
+
+RIGHT:
+- Conversation information.
+- Participants.
+- Shared files.
+- Group information where applicable.
+
+On mobile, display the conversation list first and open the selected conversation as a separate screen.
+
+### Realtime requirements
+
+Use Supabase Realtime for:
+
+- New message delivery.
+- Typing indicators.
+- Presence.
+- Message status updates.
+- Conversation updates.
+
+Messages must be saved in PostgreSQL.
+
+Implement proper participant authorization. Users must never be able to read conversations they do not belong to.
+
+---
+
+# 9. DEVELOPER PROJECT SHOWCASE
+
+Create a professional project showcase section.
+
+This allows members to present their software development work.
+
+### Project submission form
+
+Include:
+
+- Project title.
+- Project description.
+- Project logo or thumbnail.
+- Project screenshots.
+- Technologies used.
+- Project category.
+- GitHub repository URL.
+- Live demo URL.
+- Project status.
+- Project creation date.
+
+Project statuses:
+
+- Planning.
+- In Development.
+- Completed.
+- Maintenance.
+
+### Project showcase interface
+
+Create an attractive project gallery with:
+
+- Project cards.
+- Project images.
+- Project names.
+- Short descriptions.
+- Technology tags.
+- Developer information.
+- Like counts.
+- Comment counts.
+- View project button.
+
+### Project interactions
+
+Members can:
+
+- Publish projects.
+- Edit their own projects.
+- Delete their own projects.
+- Like projects.
+- Comment on projects.
+- Bookmark projects.
+- Share projects.
+- Contact project owners.
+- Report inappropriate projects.
+
+### Project discovery
+
+Include:
+
+- Latest Projects.
+- Trending Projects.
+- Featured Projects.
+- Most Popular.
+- Projects by Technology.
+- Projects by Category.
+
+Administrators should be able to feature projects.
+
+---
+
+# 10. DEVELOPER PROFILES
+
+Every registered member must have a professional developer profile.
+
+### Profile information
+
+- Profile picture.
+- Cover image.
+- Full name.
+- Username.
+- Biography.
+- Country.
+- City (optional).
+- Programming experience.
+- Programming skills.
+- Interests.
+- GitHub profile URL.
+- LinkedIn URL.
+- Personal portfolio URL.
+- Website URL.
+- Registration date.
+
+### Profile statistics
+
+- Followers.
+- Following.
+- Published posts.
+- Projects.
+- Contributions.
+- Community memberships.
+
+### Profile tabs
+
+1. Overview.
+2. Projects.
+3. Posts.
+4. Skills.
+5. Activity.
+
+### Social functionality
+
+Implement:
+
+- Follow developers.
+- Unfollow developers.
+- View followers.
+- View following.
+- Search developers.
+- Contact developers.
+- Share developer profiles.
+
+Users must be able to edit their own profiles.
+
+---
+
+# 11. PROGRAMMING COMMUNITIES
+
+Create a system where members can create, discover, and join specialized programming groups.
+
+### Example communities
+
+- PHP Developers.
+- JavaScript Developers.
+- Python Programmers.
+- Flutter Developers.
+- React Developers.
+- Android Developers.
+- AI & Machine Learning.
+- Cybersecurity Community.
+- Database Developers.
+- Malawi Developers.
+- African Developers.
+- UI/UX Designers.
+
+### Community creation
+
+Allow authorized members to create communities.
+
+Collect:
+
+- Community name.
+- Description.
+- Community logo.
+- Cover image.
+- Category.
+- Public or private visibility.
+- Community rules.
+
+### Community features
+
+Every community should have:
+
+- Community overview.
+- Members.
+- Discussion feed.
+- Announcements.
+- Group resources.
+- Group moderation.
+- Group administrators.
+- Join and leave functionality.
+- Member search.
+- Community chat.
+
+Private communities must require authorization before membership and content access.
+
+---
+
+# 12. QUESTIONS AND ANSWERS
+
+Create a technical question-and-answer system inspired by developer knowledge-sharing platforms.
+
+### Question submission
+
+Members can:
+
+- Ask technical questions.
+- Add detailed descriptions.
+- Attach code snippets.
+- Add programming tags.
+- Include screenshots where appropriate.
+
+### Answer functionality
+
+Other members can:
+
+- Submit answers.
+- Edit their own answers.
+- Comment on answers.
+- Upvote answers.
+- Downvote answers.
+- Mark helpful answers.
+- Accept an answer as the question owner.
+
+### Question discovery
+
+Include:
+
+- Latest Questions.
+- Trending Questions.
+- Unanswered Questions.
+- Most Answered.
+- Questions by Technology.
+
+Build a searchable programming knowledge base.
+
+---
+
+# 13. NOTIFICATION SYSTEM
+
+Implement a complete notification center.
+
+Users should receive notifications for:
+
+- New followers.
+- Post likes.
+- Comments.
+- Comment replies.
+- Project likes.
+- Project comments.
+- Private messages.
+- Group messages.
+- Mentions.
+- Answers to questions.
+- Community announcements.
+- Administrative announcements.
+
+### Notification interface
+
+- Notification icon.
+- Unread counter.
+- Notification list.
+- Read and unread indicators.
+- Mark as read.
+- Mark all as read.
+- Delete notifications.
+- Notification preferences.
+
+Use Supabase Realtime for appropriate live notification updates.
+
+Design the notification system so email notifications can be added through a secure server-side email service.
+
+---
+
+# 14. OPPORTUNITIES AND COLLABORATION
+
+Create a developer opportunities section.
+
+Allow members and authorized organizations to publish:
+
+- Freelance jobs.
+- Full-time jobs.
+- Part-time jobs.
+- Internships.
+- Volunteer opportunities.
+- Hackathons.
+- Programming competitions.
+- Collaboration requests.
+- Project partnership opportunities.
+
+### Opportunity fields
+
+- Title.
+- Description.
+- Opportunity type.
+- Required skills.
+- Location.
+- Remote or onsite.
+- Application URL or contact method.
+- Deadline.
+- Publisher.
+
+### Features
+
+- Search opportunities.
+- Filter by category.
+- Save opportunities.
+- Share opportunities.
+- View opportunity details.
+- Report fraudulent listings.
+
+---
+
+# 15. LEARNING RESOURCES
+
+Build a programming learning library.
+
+Categories:
+
+- Web Development.
+- Mobile Development.
+- Backend Development.
+- Frontend Development.
+- Database Management.
+- Artificial Intelligence.
+- Cybersecurity.
+- Software Engineering.
+- UI/UX Design.
+
+Resource types:
+
+- Tutorials.
+- Documentation.
+- PDF files.
+- Videos.
+- Code snippets.
+- External learning links.
+
+Allow members to submit resources subject to moderation.
+
+Implement search, categories, bookmarks, and resource details.
+
+---
+
+# 16. SEARCH AND DISCOVERY
+
+Create a powerful global search system.
+
+Users should be able to search for:
+
+- Developers.
+- Posts.
+- Projects.
+- Communities.
+- Questions.
+- Tutorials.
+- Opportunities.
+
+Provide search suggestions and appropriate filters.
+
+Implement efficient database queries and pagination.
+
+---
+
+# 17. ADMINISTRATION PANEL
+
+Create a separate, secure administration dashboard.
+
+Route example:
+
+/admin
+
+This area must be protected using backend-enforced role-based permissions.
+
+### Administrative roles
+
+SUPER ADMIN:
+- Complete platform access.
+- Manage all users.
+- Manage administrators and moderators.
+- Manage platform configuration.
+- View analytics.
+- Manage roles and permissions.
+- Review audit logs.
+
+MODERATOR:
+- Review reported content.
+- Moderate posts and comments.
+- Review reported users.
+- Manage community discussions.
+- Take authorized moderation actions.
+
+MEMBER:
+- Normal community participation.
+- No administrative privileges.
+
+### Admin dashboard overview
+
+Display:
+
+- Total registered users.
+- Active users.
+- New registrations.
+- Total posts.
+- Total projects.
+- Total communities.
+- Total questions.
+- Reported content.
+- Pending moderation tasks.
+- Recent platform activity.
+
+Use real database statistics.
+
+### Admin modules
+
+1. Dashboard.
+2. User Management.
+3. Roles and Permissions.
+4. Post Management.
+5. Comment Management.
+6. Project Management.
+7. Community Management.
+8. Question Management.
+9. Opportunity Management.
+10. Resource Management.
+11. Reports and Moderation.
+12. Announcements.
+13. Notifications Management.
+14. Analytics.
+15. Audit Logs.
+16. Platform Settings.
+
+### User management
+
+Administrators should be able to:
+
+- View registered users.
+- Search users.
+- Filter users.
+- View user profiles.
+- Suspend accounts.
+- Restore suspended accounts.
+- Ban accounts according to policy.
+- Assign moderator permissions.
+- Manage user roles.
+
+### Content moderation
+
+Allow moderators to:
+
+- Review reports.
+- View reported content.
+- Investigate complaints.
+- Remove violating content.
+- Warn users.
+- Escalate serious issues.
+- Record moderation decisions.
+
+Every sensitive administrative action should be logged.
+
+---
+
+# 18. DATABASE ARCHITECTURE
+
+Use Supabase PostgreSQL.
+
+Create a properly normalized relational database.
+
+Suggested tables:
+
+### User management
+- profiles
+- roles
+- user_roles
+- user_settings
+
+### Social networking
+- posts
+- post_media
+- comments
+- post_likes
+- comment_likes
+- follows
+- bookmarks
+
+### Projects
+- projects
+- project_images
+- project_likes
+- project_comments
+- project_technologies
+
+### Communities
+- communities
+- community_members
+- community_posts
+- community_rules
+- community_announcements
+
+### Messaging
+- conversations
+- conversation_members
+- messages
+- message_attachments
+- message_reads
+
+### Questions and answers
+- questions
+- answers
+- question_tags
+- answer_votes
+
+### Notifications
+- notifications
+- notification_preferences
+
+### Opportunities
+- opportunities
+- opportunity_bookmarks
+- opportunity_applications
+
+### Resources
+- resources
+- resource_categories
+- resource_bookmarks
+
+### Administration
+- reports
+- moderation_actions
+- announcements
+- audit_logs
+- platform_settings
+
+### Database requirements
+
+- Use UUID primary keys where appropriate.
+- Define foreign key relationships.
+- Create indexes for frequently queried columns.
+- Add timestamps.
+- Add suitable unique constraints.
+- Implement data validation.
+- Configure cascading behavior carefully.
+- Create database migrations.
+- Use transactions where appropriate.
+
+Create all required SQL migration files.
+
+Do not rely on frontend-only security.
+
+---
+
+# 19. SECURITY AND PERMISSIONS
+
+Security is a critical requirement.
+
+Implement:
+
+- Supabase Row Level Security.
+- Secure authentication.
+- Backend authorization.
+- Role-based access control.
+- Ownership checks.
+- Secure file uploads.
+- File type and size validation.
+- Input validation.
+- Safe rendering of user-generated content.
+- Rate limiting for sensitive actions.
+- Protection against unauthorized access.
+- Secure handling of private messages.
+- Protection against privilege escalation.
+
+### Important access rules
+
+1. Users can edit their own profiles.
+2. Users can edit and delete their own posts.
+3. Users can edit and delete their own projects.
+4. Users can access only conversations in which they participate.
+5. Private communities must enforce membership restrictions.
+6. Only authorized administrators can access admin functionality.
+7. Moderators can only perform actions assigned to their roles.
+8. No user can assign themselves an administrative role.
+9. Private files must have suitable access policies.
+10. Sensitive operations must be validated on the backend.
+
+Create and test RLS policies for every relevant database table.
+
+Never trust frontend role checks as the only security mechanism.
+
+---
+
+# 20. ADDITIONAL FUNCTIONAL REQUIREMENTS
+
+Implement:
+
+- Professional loading screens.
+- Form validation.
+- Error messages.
+- Success notifications.
+- Confirmation dialogs.
+- Empty states.
+- Search functionality.
+- Pagination.
+- Realtime updates.
+- Image uploads.
+- File uploads.
+- Profile picture uploads.
+- User settings.
+- Privacy settings.
+- Notification preferences.
+- Account deletion workflow.
+- Responsive navigation.
+
+Use proper error boundaries and prevent application crashes.
+
+---
+
+# 21. APPLICATION STRUCTURE
+
+Organize the project into logical modules.
+
+Suggested structure:
+
+src/
+  components/
+    common/
+    layout/
+    navigation/
+    forms/
+    cards/
+    modals/
+
+  pages/
+    public/
+    auth/
+    dashboard/
+    community/
+    projects/
+    messages/
+    profiles/
+    questions/
+    opportunities/
+    resources/
+    notifications/
+    admin/
+    settings/
+
+  hooks/
+  services/
+  contexts/
+  types/
+  utils/
+  lib/
+  styles/
+
+supabase/
+  migrations/
+  functions/
+  seed.sql
+
+Create reusable components rather than duplicating the same UI across multiple pages.
+
+---
+
+# 22. PERFORMANCE AND SCALABILITY
+
+Build the application with future growth in mind.
+
+Requirements:
+
+- Optimized database queries.
+- Indexed database fields.
+- Lazy loading where appropriate.
+- Image optimization.
+- Pagination for large lists.
+- Efficient realtime subscriptions.
+- Proper subscription cleanup.
+- Optimized React rendering.
+- Appropriate caching.
+- Efficient search.
+- Graceful handling of network interruptions.
+
+Design for an expanding international community.
+
+---
+
+# 23. TESTING AND QUALITY ASSURANCE
+
+Before considering the project complete, test the following:
+
+### Authentication
+- Registration works.
+- Login works.
+- Email verification works.
+- Password recovery works.
+- Logout works.
+- Sessions persist correctly.
+
+### Community
+- Posts can be created.
+- Comments work.
+- Likes work.
+- Following works.
+- Images upload correctly.
+
+### Messaging
+- Private messages are delivered.
+- Messages persist.
+- Group conversations work.
+- Unauthorized users cannot read conversations.
+
+### Projects
+- Project creation works.
+- Screenshots upload.
+- GitHub links work.
+- Project interactions work.
+
+### Administration
+- Admin routes are protected.
+- User management works.
+- Moderator permissions work.
+- Reports can be reviewed.
+- Unauthorized members cannot perform administrative actions.
+
+### Responsive testing
+- Desktop.
+- Laptop.
+- Tablet.
+- Android phone.
+- iPhone.
+
+Fix errors before proceeding to the next implementation phase.
+
+Do not claim that functionality works unless it has actually been implemented and tested.
+
+---
+
+# 24. DEPLOYMENT PREPARATION
+
+Prepare the application for production deployment.
+
+Include:
+
+- Environment variable documentation.
+- Supabase configuration instructions.
+- Database migration instructions.
+- Production build configuration.
+- GitHub integration.
+- Vercel deployment compatibility.
+- Custom domain configuration guidance.
+- Production security checklist.
+- Database backup recommendations.
+
+Provide an example environment file containing variable names only, without real secrets.
+
+---
+
+# 25. DEVELOPMENT EXECUTION INSTRUCTIONS
+
+Build this project incrementally.
+
+Do not attempt to generate every module in one step.
+
+### STAGE 1: FOUNDATION
+
+First implement:
+
+- Project initialization.
+- Folder architecture.
+- Design system.
+- Landing page.
+- Authentication UI.
+- Dashboard layout.
+- Responsive navigation.
+- Reusable components.
+
+### STAGE 2: BACKEND
+
+Implement:
+
+- Supabase integration.
+- Database schema.
+- Migrations.
+- Authentication.
+- Profiles.
+- Roles.
+- RLS security policies.
+
+### STAGE 3: SOCIAL FEATURES
+
+Implement:
+
+- Community feed.
+- Posts.
+- Comments.
+- Likes.
+- Followers.
+- Bookmarks.
+
+### STAGE 4: DEVELOPER FEATURES
+
+Implement:
+
+- Project showcase.
+- Developer profiles.
+- Communities.
+- Questions and answers.
+
+### STAGE 5: COMMUNICATION
+
+Implement:
+
+- Private messaging.
+- Group messaging.
+- Realtime updates.
+- Notifications.
+- Online presence.
+
+### STAGE 6: ADMINISTRATION
+
+Implement:
+
+- Admin dashboard.
+- User management.
+- Moderation.
+- Reports.
+- Analytics.
+- Announcements.
+- Platform settings.
+
+### STAGE 7: PRODUCTION
+
+Implement:
+
+- Testing.
+- Security verification.
+- Performance optimization.
+- Responsive testing.
+- Deployment preparation.
+
+---
+
+# 26. IMPORTANT FINAL INSTRUCTIONS
+
+The result must be a complete, professional developer community platform.
+
+Prioritize quality, security, usability, scalability, and a consistent visual identity.
+
+Do not create a simple template website.
+
+Do not use fake functionality.
+
+Do not create buttons that do nothing.
+
+Do not leave important pages as placeholders.
+
+Do not use mock users or mock statistics as actual platform data.
+
+Do not expose private backend credentials.
+
+Do not sacrifice security for convenience.
+
+Every major feature must be connected to the real backend.
+
+Every user-facing feature must have appropriate loading, success, and error states.
+
+Ensure all pages work properly on desktop and mobile.
+
+Build reusable, maintainable code.
+
+**Begin by creating the complete foundation and first-stage UI. After that, implement the backend and remaining modules incrementally, testing each stage before moving forward.**
+
+The final result should be a world-class platform called PROGRAMMERS HUB — a place where developers connect, code, collaborate, learn, and build together.
